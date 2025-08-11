@@ -1,0 +1,19 @@
+# Python
+*.pyc
+__pycache__/
+*.log
+.env
+.venv/
+server.log
+
+# Node / React
+node_modules/
+dist/
+*.local
+*.cache
+
+# SO / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/

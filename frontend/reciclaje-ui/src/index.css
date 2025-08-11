@@ -1,0 +1,28 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans", "DejaVu Sans", Arial, sans-serif;
+  color:#fff; background: radial-gradient(1200px 600px at 10% 10%, #0b1220 0, #0a1120 40%, #0a1222 100%);
+}
+.container { max-width:1100px; margin:0 auto; padding:clamp(16px,2vw,32px); }
+.header { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.brand { font-weight:800; font-size:clamp(18px,3vw,28px); letter-spacing:.3px; }
+.btn { background:#10b981; color:#fff; border:none; border-radius:14px; padding:10px 16px; font-weight:700; }
+.btn.ghost { background:transparent; border:1px solid rgba(255,255,255,.25); }
+.card { background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12); border-radius:20px; padding:clamp(16px,2vw,24px); }
+.h1 { font-weight:900; font-size:clamp(28px,5vw,44px); margin:0 0 8px; }
+.lead { opacity:.9; font-size:clamp(14px,2.2vw,18px); }
+.counter { font-size:clamp(56px,12vw,120px); font-weight:900; line-height:1; margin:8px 0 0; }
+.grid { display:grid; gap:16px; grid-template-columns:1fr; } @media(min-width:700px){ .grid{ grid-template-columns:1fr 1fr; } }
+.badge { display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border-radius:999px; background:rgba(0,255,153,.12); border:1px solid rgba(0,255,153,.3); font-size:12px; }
+.dot { width:10px; height:10px; border-radius:50%; background:#22c55e; box-shadow:0 0 10px #22c55e; }
+.footer { text-align:center; opacity:.65; font-size:12px; margin-top:24px; }
+
+/* Modal */
+.modal-backdrop { position:fixed; inset:0; background:rgba(0,0,0,.55); display:flex; align-items:center; justify-content:center; padding:16px;}
+.modal { width:min(560px,96vw); background:#0f172a; border:1px solid #1f2937; border-radius:20px; padding:20px;}
+.modal h3 { margin:6px 0 8px; font-size:clamp(20px,3.6vw,28px);}
+.modal p { opacity:.9; margin:0 0 16px;}
+.modal .row { display:flex; gap:12px; justify-content:flex-end; flex-wrap:wrap;}
+.link { color:#93c5fd; text-decoration:none;}

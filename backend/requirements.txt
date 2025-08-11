@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+gpiozero
+gpiod
+rpi-lgpio
+hx711==1.1.2.3
